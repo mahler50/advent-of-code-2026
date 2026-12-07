@@ -29,7 +29,7 @@ mod tests {
     #[test]
     fn test() {
         let ans = multiply_three_ids(
-            "D:\\Programming\\personal\\aoc2026\\input\\input1.txt",
+            "input\\input1.txt",
             false,
         )
         .unwrap();
@@ -39,7 +39,7 @@ mod tests {
     #[test]
     fn test2() {
         let ans = multiply_three_ids(
-            "D:\\Programming\\personal\\aoc2026\\input\\input1.txt",
+            "input\\input1.txt",
             true,
         )
         .unwrap();
